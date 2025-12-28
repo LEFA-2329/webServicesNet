@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Professional Web Development Services | Lefa Malatji</title>
+<meta name="description" content="Affordable, fast, and professional web development services in South Africa by Lefa Malatji. Build your business website, landing page, or portfolio.">
+<meta name="keywords" content="Web developer, South Africa, Business websites, Landing pages, Portfolio, Web development services">
+<meta name="author" content="Lefa Malatji">
+<link rel="canonical" href="https://yourdomain.com">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Lefa Malatji Web Development",
+  "image": "https://yourdomain.com/images/profile4.jpg",
+  "priceRange": "R1500-R6000",
+  "telephone": "+27697294309",
+  "email": "lazylefa@gmail.com",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "South Africa"
+  },
+  "url": "https://yourdomain.com"
+}
+</script>
+<style>
+    body {
+        font-family: 'Inter', sans-serif;
+        line-height: 1.6;
+        color: #333;
+        transition: background 0.3s, color 0.3s;
+    }
+    .navbar{
+        position:fixed;
+        top:0;
+        width:100%;
+        z-index:1000;
+        -webkit-backdrop-filter: blur(10px);
+        backdrop-filter: blur(10px);
+        background: transparent !important;
+    }
+    .nav-link{
+        color:#000000;
+        transition: color 0.3s;
+    }
+    .nav-link:hover, .nav-link:focus {
+        color:#a9a9a9;
+    }
+    .profile-header {
+        border-radius: 50%;
+        margin-right: 10px;
+        transition: transform 1s ease;
+    }
+    .profile-header:hover {
+        transform: scale(1.3) rotateZ(360deg);
+    }
+    small { 
+        font-size: 0.8rem; 
+        font-weight:lighter; 
+        color: #818181; 
+    }
+    #darkToggle {
+        border:none;
+        background:transparent;
+    }
+    .hero { 
+        background: radial-gradient(whitesmoke 10%, white); 
+        color: rgb(40, 40, 40); 
+        padding: 120px 0; 
+        position: relative; 
+        overflow: hidden; 
+        box-shadow: 0 4px 20px rgba(0,0,0,0.1); 
+        transition: background 0.3s, color 0.3s; 
+    }
+    .hero .container { 
+        position: relative; 
+        z-index: 1; }
+    .image{ max-width: 250px; 
+        border-radius:50%0%50%0%; 
+    }
+    .section {
+         padding: 80px 0; 
+         transition: background 0.3s, color 0.3s; 
+        }
+    .section h2 { 
+        font-weight: 600; 
+        margin-bottom: 2rem; 
+        color: #1e3c72; 
+        transition: color 0.3s; 
+    }
+    .timeline { 
+        position: relative; 
+        padding-left: 40px; 
+    }
+    .timeline::before { 
+        content: '';
+         position: absolute; 
+         left: 20px; top: 0; 
+         bottom: 0; 
+         width: 3px; 
+         background: linear-gradient(to bottom, #1e3c72, #2a5298); 
+         border-radius: 2px; 
+        }
+    .timeline-item { 
+        position: relative; 
+        margin-bottom: 30px; 
+        background: white; 
+        padding: 20px; 
+        border-radius: 10px; 
+        box-shadow: 0 2px 10px rgba(0,0,0,0.1); 
+        transition: background 0.3s, color 0.3s;
+     }
+    .timeline-item::before {
+         content: ''; 
+         position: absolute; 
+         left: -27px; 
+         top: 20px; 
+         width: 16px; 
+         height: 16px; 
+         border-radius: 50%;
+          background: #1e3c72; 
+          border: 3px solid white; 
+          box-shadow: 0 0 0 3px #2a5298; 
+        }
+    .pricing-card { 
+        border: none; 
+        box-shadow: 0 8px 25px rgba(0,0,0,0.1); 
+        transition: all 0.3s ease; 
+        border-radius: 15px; 
+        overflow: hidden; 
+    }
+    .pricing-card:hover { 
+        transform: translateY(-10px);
+         box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+         }
+    .pricing-card .card-body { 
+        padding: 2rem; 
+    }
+    .contact-info { 
+        background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%); 
+        padding: 30px; 
+        border-radius: 15px; 
+        border: none; 
+        box-shadow: 0 4px 15px rgba(0,0,0,0.1); 
+        transition: background 0.3s, color 0.3s; 
+    }
+    .btn-primary { 
+        background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%); 
+        border: none; 
+        border-radius: 25px; 
+        padding: 12px 30px; 
+        font-weight: 500; 
+        transition: all 0.3s ease; 
+    }
+    .btn-primary:hover { 
+        transform: translateY(-2px);
+         box-shadow: 0 5px 15px rgba(30, 60, 114, 0.4);
+         }
+    .list-group-item { 
+        border: none; 
+        background: transparent; 
+        padding: 15px 0; 
+        font-weight: 500; 
+        transition: background 0.3s, color 0.3s; 
+    }
+    .footer { 
+        background: #1e3c72; 
+        color: white; 
+        transition: background 0.3s, color 0.3s; 
+    }
+    .whatsapp-btn {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        background-color: #25D366;
+        text-decoration: none;
+        color: white;
+        border-radius: 50px;
+        padding: 12px 20px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        transition: background-color 0.3s, transform 0.3s;
+        z-index: 1000;
+    }
+    .whatsapp-btn:hover {
+        background-color: #128C7E;
+        transform: translateY(-2px);
+    }
+    .fade-in { 
+        animation: fadeIn 1s ease-in; 
+    }
+    @keyframes fadeIn {
+         from {
+             opacity: 0;
+              transform: translateY(20px); 
+            } 
+            to 
+            { 
+                opacity: 1; 
+                transform: translateY(0); 
+            } 
+        }
+
+    /* DARK MODE */
+    body.dark { background: #121212; color: #e0e0e0; }
+    body.dark .navbar { background: #1a1a1a !important;}
+    body.dark .nav-link { color: #e0e0e0 !important; }
+    body.dark .title{ color: #fff !important; }
+    body.dark .hero { background: #1e1e1e !important; color: #fff; }
+    body.dark .section { background: #1a1a1a !important; color: #e0e0e0; }
+    body.dark .timeline-item { background: #2a2a2a !important; color: #e0e0e0; }
+    body.dark .pricing-card { background: #2a2a2a !important; color: #e0e0e0; }
+    body.dark .contact-info { background: #2a2a2a !important; color: #fff; }
+    body.dark .footer { background: #121212 !important; color: #e0e0e0; }
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg ">
+<div class="container">
+<a class="navbar-brand d-flex" href="#">
+    <img src="images/profile4.jpg"
+     alt="Lefa Malatji Web Developer South Africa"
+     width="60"
+     height="60"
+     loading="lazy"
+     class="d-inline-block profile-header align-text-top">
+
+<span class="ms-2 title fw-bold">Lefa Malatji <br> <small>software developer</small></span>
+</a>
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+<span class="navbar-toggler-icon"></span>
+    </button>
+<div class="collapse navbar-collapse" id="navbarNav">
+<ul class="navbar-nav ms-auto">
+<li class="nav-item"><a class="nav-link" href="#introduction">Introduction</a></li>
+<li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+<li class="nav-item"><a class="nav-link" href="#pricing">Pricing</a></li>
+<li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+</ul>
+<button id="darkToggle" class="btn btn-outline-secondary ms-3">🌙</button>
+</div>
+</div>
+</nav>
+
+
+    <section class="hero">
+        <div class="container text-center">
+            <h1 class="display-4 fw-bold">Web Development Services</h1>
+            <p class="lead"></p>
+            <div class="contact-info mt-4">
+                <p><i class="fas fa-envelope"></i> Email: lazylefa@gmail.com</p>
+                <p><i class="fab fa-whatsapp"></i> Phone/WhatsApp: 069 729 4309</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="introduction" class="section">
+        <div class="container">
+            <h2 class="text-center mb-5">Introduction</h2>
+            <div class="row align-items-center">
+                <div class="col-lg-4 text-center mb-4 mb-lg-0">
+                   <img src="images/profile1.jpg"
+     alt="Lefa Malatji Professional Web Developer"
+     class="img-fluid image"
+     loading="lazy">
+
+                </div>
+                <div class="col-lg-8">
+                    <p class="lead">This proposal outlines professional web development services aimed at helping small and growing businesses establish a strong online presence. In today's digital world, a modern, responsive website is essential for attracting customers, building credibility, and increasing sales.</p>
+                    <p>As a web developer with strong skills in HTML, CSS, JavaScript, and backend fundamentals, I specialize in building fast, affordable, and effective websites tailored to business needs.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section bg-light">
+        <div class="container">
+            <h2 class="text-center mb-4">Problem Statement</h2>
+            <p>Many small businesses face the following challenges:</p>
+            <ul class="list-unstyled">
+                <li><i class="fas fa-times-circle text-danger me-2"></i> No website or outdated website</li>
+                <li><i class="fas fa-times-circle text-danger me-2"></i> Poor mobile responsiveness</li>
+                <li><i class="fas fa-times-circle text-danger me-2"></i> Slow-loading pages</li>
+                <li><i class="fas fa-times-circle text-danger me-2"></i> Difficulty being found online</li>
+                <li><i class="fas fa-times-circle text-danger me-2"></i> Lack of trust from customers</li>
+            </ul>
+            <p class="mt-3">These challenges reduce visibility and limit business growth.</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <h2 class="text-center mb-4">Proposed Solution</h2>
+            <p>I propose to design and develop a modern, responsive, and user-friendly website that:</p>
+            <div class="row">
+                <div class="col-md-6">
+                    <ul class="list-unstyled">
+                        <li><i class="fas fa-check-circle text-success me-2"></i> Works on all devices (mobile, tablet, desktop)</li>
+                        <li><i class="fas fa-check-circle text-success me-2"></i> Clearly presents services and contact details</li>
+                    </ul>
+                </div>
+                <div class="col-md-6">
+                    <ul class="list-unstyled">
+                        <li><i class="fas fa-check-circle text-success me-2"></i> Improves customer trust and engagement</li>
+                        <li><i class="fas fa-check-circle text-success me-2"></i> Is easy to maintain and update</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="services" class="section">
+        <div class="container">
+            <h2 class="text-center mb-4">Services Offered</h2>
+            <div class="row">
+                <div class="col-md-6">
+                    <h3>Core Services</h3>
+                    <ul>
+                        <li>Business websites (3–5 pages)</li>
+                        <li>Landing pages</li>
+                        <li>Portfolio websites</li>
+                        <li>Website redesigns</li>
+                        <li>Bug fixing and improvements</li>
+                    </ul>
+                </div>
+                <div class="col-md-6">
+                    <h3>Optional Add-ons</h3>
+                    <ul>
+                        <li>Basic backend/API integration</li>
+                        <li>CRUD functionality (e.g., managing content)</li>
+                        <li>Google Maps integration</li>
+                        <li>Domain & hosting setup assistance</li>
+                        <li>Maintenance & updates</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section bg-light">
+        <div class="container">
+            <h2 class="text-center mb-4">Technology Stack</h2>
+            <div class="row text-center">
+                <div class="col-md-4">
+                    <h4>Frontend</h4>
+                    <p>HTML5, CSS3, JavaScript</p>
+                </div>
+                <div class="col-md-4">
+                    <h4>Styling</h4>
+                    <p>Bootstrap / Tailwind CSS</p>
+                </div>
+                <div class="col-md-4">
+                    <h4>Backend (if required)</h4>
+                    <p>Node.js, Express, PHP</p>
+                </div>
+            </div>
+            <p class="text-center mt-3">Version Control: Git & GitHub</p>
+            <p class="text-center">This stack ensures reliability, performance, and scalability.</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <h2 class="text-center mb-4">Timeline</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <strong>Requirement gathering:</strong> 1 day
+                </div>
+                <div class="timeline-item">
+                    <strong>Design & layout:</strong> 1–2 days
+                </div>
+                <div class="timeline-item">
+                    <strong>Development:</strong> 2–3 days
+                </div>
+                <div class="timeline-item">
+                    <strong>Testing & revisions:</strong> 1 day
+                </div>
+                <div class="timeline-item">
+                    <strong>Deployment:</strong> 1 day
+                </div>
+            </div>
+            <p class="text-center mt-3"><i class="fas fa-clock"></i> <strong>Total estimated time: 5–7 days</strong></p>
+        </div>
+    </section>
+
+    <section id="pricing" class="section bg-light">
+        <div class="container">
+            <h2 class="text-center mb-4">Pricing</h2>
+            <h3>Standard Packages</h3>
+            <div class="container">
+    <h2 class="text-center">Services Offered</h2>
+    <div class="row text-center mt-4">
+        <div class="col-md-4 mb-3">
+            <div class="pricing-card p-3">
+                <h5>Business Website</h5>
+                <p>3–5 pages | Mobile-friendly | SEO optimized</p>
+                <p><strong>R3,000 – R6,000</strong></p>
+            </div>
+        </div>
+        <div class="col-md-4 mb-3">
+            <div class="pricing-card p-3">
+                <h5>Landing Page</h5>
+                <p>One-page website to capture leads</p>
+                <p><strong>R1,500 – R3,000</strong></p>
+            </div>
+        </div>
+        <div class="col-md-4 mb-3">
+            <div class="pricing-card p-3">
+                <h5>Bug Fix / Update</h5>
+                <p>Fast fixes and improvements</p>
+                <p><strong>R300 – R500/hour</strong></p>
+            </div>
+        </div>
+    </div>
+</div>
+            <p class="text-center mt-3"><i class="fas fa-lightbulb text-warning"></i> Final pricing depends on project complexity and additional features.</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <h2 class="text-center mb-4">Payment Terms</h2>
+            <ul class="list-group list-group-flush">
+                <li class="list-group-item">50% deposit before project start</li>
+                <li class="list-group-item">50% upon completion and approval</li>
+                <li class="list-group-item">Payments via EFT or agreed method</li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="section bg-light">
+        <div class="container">
+            <h2 class="text-center mb-4">Why Choose Me</h2>
+            <div class="row">
+                <div class="col-md-6">
+                    <ul class="list-unstyled">
+                        <li><i class="fas fa-dollar-sign text-success me-2"></i> Affordable pricing for small businesses</li>
+                        <li><i class="fas fa-rocket text-primary me-2"></i> Fast turnaround time</li>
+                        <li><i class="fas fa-comments text-info me-2"></i> Clear communication</li>
+                    </ul>
+                </div>
+                <div class="col-md-6">
+                    <ul class="list-unstyled">
+                        <li><i class="fas fa-cogs text-secondary me-2"></i> Custom solutions (not templates only)</li>
+                        <li><i class="fas fa-shield-alt text-warning me-2"></i> Strong technical foundation in web development</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container text-center">
+            <h2 class="mb-4">Conclusion</h2>
+            <p class="lead">A professional website is an investment that pays off through increased visibility, credibility, and customer engagement. I am confident that my skills and dedication will deliver a website that meets your business goals.</p>
+            <p>I look forward to working with you and helping your business grow online.</p>
+           
+        </div>
+    </section>
+    
+<section id="contact" class="section bg-light text-center">
+<div class="container">
+<h2>Contact Me</h2>
+<p class="lead">Ready to grow your business online? Get in touch today!</p>
+<p>Email: <a href="mailto:lazylefa@gmail.com">lazylefa@gmail.com</a></p>
+<p>Phone/WhatsApp: <a href="https://wa.me/27697294309" target="_blank">+27 69 729 4309</a></p>
+<a href="mailto:lazylefa@gmail.com" class="btn btn-primary mt-2"><i class="fas fa-envelope"></i> Send Email</a>
+</div>
+</section>
+
+<footer class="bg-dark text-white py-4">
+<div class="container text-center">
+<p>&copy;  Lefa Malatji. Software Developer SOUTH AFRICA</p>
+<a href="https://wa.me/27697294309" target="_blank" class="whatsapp-btn"><i class="fab fa-whatsapp"></i> Chat Now</a>
+
+</div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+    // Dark mode toggle with localStorage
+    const toggleBtn = document.getElementById('darkToggle');
+
+    // Load saved preference
+    if(localStorage.getItem('darkMode') === 'enabled'){
+        document.body.classList.add('dark');
+    }
+
+    toggleBtn.addEventListener('click', () => {
+        document.body.classList.toggle('dark');
+        if(document.body.classList.contains('dark')){
+            localStorage.setItem('darkMode', 'enabled');
+        } else {
+            localStorage.setItem('darkMode', 'disabled');
+        }
+    });
+</script>
+
+</body>
+</html>
